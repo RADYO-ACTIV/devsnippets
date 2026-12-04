@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* --------------------------------------------------------------------------
+   1. Raw palette — generates utilities like bg-brand-600, text-neutral-400
+   -------------------------------------------------------------------------- */
+@theme {
+  /* Brand purple — 300 & 600 are the exact FAB / active-tab colours */
+  --color-brand-50:  #f5f3fc;
+  --color-brand-100: #ece7f8;
+  --color-brand-200: #d8d0f1;
+  --color-brand-300: #b2a2e1; /* dark-theme accent */
+  --color-brand-400: #9585c4;
+  --color-brand-500: #7b6ca9;
+  --color-brand-600: #64558e; /* light-theme accent */
+  --color-brand-700: #514573;
+  --color-brand-800: #3f3659;
+  --color-brand-900: #2d2640;
+  --color-brand-950: #1b1726;
+
+  /* Neutrals (slightly warm/purple-tinted greys from the UI) */
+  --color-neutral-0:   #ffffff; /* light background */
+  --color-neutral-50:  #f5f0f7; /* light note card */
+  --color-neutral-100: #f1eff2; /* light divider */
+  --color-neutral-400: #ada8ae; /* light muted text (content, date) */
+  --color-neutral-500: #a6a6a6; /* inactive nav icon/label */
+  --color-neutral-600: #5f5a60; /* dark-theme check badge */
+  --color-neutral-800: #343434; /* dark note card */
+  --color-neutral-900: #151515; /* dark divider */
+  --color-neutral-950: #000000; /* dark background */
+  --color-neutral-ink: #1c1b1f; /* light primary text */
+}
+
+/* --------------------------------------------------------------------------
+   2. Semantic tokens — one name, two values (light / dark)
+   -------------------------------------------------------------------------- */
+:root {
+  --background:      var(--color-neutral-0);
+  --surface:         var(--color-neutral-50);
+  --foreground:      var(--color-neutral-ink);
+  --muted:           var(--color-neutral-400);
+  --primary:         var(--color-brand-600);
+  --nav:             var(--color-neutral-0);
+  --nav-inactive:    var(--color-neutral-500);
+  --border:          var(--color-neutral-100);
+  --badge:           var(--color-neutral-400);
+}
+
+.dark {
+  --background:      var(--color-neutral-950);
+  --surface:         var(--color-neutral-800);
+  --foreground:      #ffffff;
+  --muted:           #e6e1e6;
+  --primary:         var(--color-brand-300);
+  --nav:             var(--color-neutral-950);
+  --nav-inactive:    var(--color-neutral-500);
+  --border:          var(--color-neutral-900);
+  --badge:           var(--color-neutral-600);
+}
+
+/* `inline` makes the utilities reference the variables directly,
+   so they switch automatically when `.dark` is applied. */
+@theme inline {
+  --color-background:   var(--background);
+  --color-surface:      var(--surface);
+  --color-foreground:   var(--foreground);
+  --color-muted:        var(--muted);
+  --color-primary:      var(--primary);
+  --color-primary-fg:   var(--primary-fg);
+  --color-nav:          var(--nav);
+  --color-nav-inactive: var(--nav-inactive);
+  --color-border:       var(--border);
+  --color-badge:        var(--badge);
+}
+#boo{
+  visibility: hidden;
+}
+
+#carr:hover #boo{
+  display: block;
+  visibility: visible;
+}
