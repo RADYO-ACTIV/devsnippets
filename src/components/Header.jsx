@@ -18,7 +18,9 @@ function Header ({categories, currentCategory, setCurrentCategory, searchTerm, s
       setCurrentCategory={setCurrentCategory}/>):(<Search searchTerm={searchTerm}
       setSearchTerm={setSearchTerm}/>)}
       </section>
-      <button className="justify-self-end" onClick={() => {setshowSelector((prevState)=>!prevState)}}>{showSelector && <SearchIcon/> || <CancelIcon/>}</button>
+      <button className="justify-self-end" onClick={() => {setshowSelector((prevState)=>!prevState)
+        setSearchTerm('')
+      }}>{showSelector && <SearchIcon/> || <CancelIcon/>}</button>
       <button onClick={() => {document.documentElement.classList.toggle("dark")
         setTheme(document.documentElement.getAttribute('class'))}}>
         {theme=='dark' && <LightModeIcon/> || <DarkModeIcon/>}

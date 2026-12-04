@@ -34,9 +34,9 @@ function App(){
     setSearchTerm={setSearchTerm}/>
     {searchTerm && <h2>Showing {visible.length} results for {searchTerm}</h2>}
     
-    {modalType &&(<div className="fixed inset-0 p-4 pt-16" 
+    {modalType &&(<div className="fixed inset-0 p-4 pt-16 bg-black/60 z-20 overflow-y-auto"
     onClick={(e) => {if (e.target === e.currentTarget) setModalType(null)}}>
-    <button className="fixed right-4 top-4 p-2 bg-surface" 
+    <button className="text-xl absolute right-4 top-4 p-2 rounded bg-surface" 
     onClick={() => {setModalType(null)}}>close</button>
     {modalType == MODAL_TYPES[0]?(<AddSnippet/>): modalType == MODAL_TYPES[1]?(
       <Mode choice={MODAL_TYPES[1]}
@@ -48,7 +48,7 @@ function App(){
     <main className="px-3">
     <ul className="flex flex-wrap gap-3">
     {visible.map(eachOne=>(
-      <li key={eachOne.Title} className="bg-surface max-w-full rounded-2xl p-2" onClick={() => {setModalContent(eachOne) 
+      <li key={eachOne.Title} className="bg-surface max-w-full grow shrink w-[min(100%,40rem)] rounded-2xl p-2" onClick={() => {setModalContent(eachOne) 
         setModalType(MODAL_TYPES[1])}}>
       <Mode choice='card'
       content={(eachOne)}/>

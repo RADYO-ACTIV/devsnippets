@@ -13,7 +13,7 @@ export const Selector = ({categories, currentCategory, setCurrentCategory})=>{
     </div>
       {Array.isArray(categories) ? (
         <div id="boo" className="absolute top-full bg-surface w-99/100">{categories.map(eachCategory=>(
-          <button className="block text-left w-full" 
+          <button className="block hover:bg-muted text-left w-full" 
           value={eachCategory} 
           onClick={() => {setCurrentCategory(eachCategory)}}>
           {eachCategory}

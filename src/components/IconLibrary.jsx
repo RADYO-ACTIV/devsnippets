@@ -135,3 +135,33 @@ export function ClipboardIcon({
   );
 }
 
+/* Bookmark  */
+
+export function BookmarkIcon({
+  size = 24,
+  strokeWidth = 1.75,
+  filled = false,
+  className,
+  ...props
+}) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      {...props}
+    >
+      <path
+        d="M7 3.5h10a1.5 1.5 0 0 1 1.5 1.5v16l-6.5-4.5L5.5 21V5A1.5 1.5 0 0 1 7 3.5Z"
+        fill={filled ? "currentColor" : "none"}
+      />
+    </svg>
+  );
+}

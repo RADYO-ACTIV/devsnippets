@@ -1,3 +1,5 @@
+import {ClipboardIcon, BookmarkIcon} from '@components/IconLibrary'
+
 function Card ({content}){
   return(<>
   <h2 className="font-black">{content?.Title}</h2>
@@ -6,11 +8,18 @@ function Card ({content}){
   </>)}
   
 function SnippetModal ({content}){
-  return(<section className="m-auto bg-background">
-  <h2 className="bg-surface">{content?.Title}</h2>
-  <code className="bg-surface">{content?.Content}</code>
-  <p className="bg-surface">{content?.Description}</p>
-  <span className="bg-surface">{content?.Language}</span>
+  return(<section className="m-auto p-4 border bg-background">
+  <div className="flex justify-between items-center">
+       <h2 className="text-2xl font-extrabold">{content?.Title}</h2>
+       <BookmarkIcon/>
+    </div>
+  <pre className="bg-surface my-6 p-4 overflow-auto relative">
+    <button onClick={()=>{navigator.clipboard.writeText(content?.Content) 
+      alert('copied to clipboard')}} className="sticky block mb-2 right-5 border left-0 rounded"><ClipboardIcon/></button>
+    {content?.Content}
+  </pre>
+  <p className="my-4">{content?.Description}</p>
+  <span className="font-bold text-lg">Language: {content?.Language}</span>
   </section>)
 }
 
