@@ -1,6 +1,6 @@
 # DevSnippets
 
-I kept losing the small bits of code I reach for over and over: a debounce function, a safe way to read a nested key, the right `fetch` error handling. They ended up scattered across old projects, Stack Overflow tabs and random text files. DevSnippets is my fix for that: one place to browse, search, save and copy the snippets I actually use.
+I kept losing the small bits of code I reach for over and over: a debounce function, a safe way to read a nested key, the right `fetch` error handling. They ended up scattered across old projects, and random text files. DevSnippets is my fix for that: one place to browse, search, save and copy the snippets I actually use.
 
 It comes with 400 hand-picked Python, SQL, JAVA and JavaScript snippets to start with, and you can add your own.
 
@@ -9,8 +9,8 @@ It comes with 400 hand-picked Python, SQL, JAVA and JavaScript snippets to start
 
 ## What it does
 
-- **Browse** a library of 200 Python and JavaScript snippets, each with a short explanation of when to use it.
-- **Search** by title or by anything in the code itself.
+- **Browse** a library of 200 Python Java, SQL and JavaScript snippets, each with a short explanation of when to use it.
+- **Search** by title, by anything in the code itself or by programming language.
 - **Filter** between *All*, *My Snippets* (the ones you've added) and *Bookmarks*.
 - **Open a snippet** to see the full code with its formatting and indentation intact.
 - **Copy** the code to your clipboard in one click.
@@ -18,7 +18,7 @@ It comes with 400 hand-picked Python, SQL, JAVA and JavaScript snippets to start
 - **Add your own** snippets with a title, code, an optional description and a language. The form tells you if you've missed something or reused a title.
 - **Switch between light and dark mode.**
 
-Everything you add or bookmark is saved in your browser, so it's still there next time you open the app. There's no account and no server: your snippets never leave your machine.
+Everything you add or bookmark is saved in your browser, so it's still there next time you open the app. There's no account and no server: your snippets never leave your machine. everything is stored in localstorage so be careful when deleting browser data.
 
 ## Built with
 
@@ -122,7 +122,3 @@ Roughly in order:
 ## Contributing
 
 It's a personal project, but issues and pull requests are welcome. If you spot a bug or have a snippet worth adding, open an issue. Please run `npm run lint` before sending a pull request.
-
-## License
-
-No license has been chosen yet. Until one is added, all rights are reserved.
